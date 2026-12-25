@@ -1,0 +1,32 @@
+[
+  {
+    "ad": "Big Buck Bunny",
+    "link": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "deqiqe": 9.93
+  },
+  {
+    "ad": "Caminandes: Gran Dillama",
+    "link": "https://commons.wikimedia.org/wiki/Special:FilePath/Caminandes,_Gran_Dillama_-_Blender_Foundation.webm",
+    "deqiqe": 2.43
+  },
+  {
+    "ad": "Spring",
+    "link": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_-_Blender_Open_Movie.webm",
+    "deqiqe": 7.73
+  },
+  {
+    "ad": "Coffee Run",
+    "link": "https://commons.wikimedia.org/wiki/Special:FilePath/Coffee_Run_-_Blender_Open_Movie-full_movie.webm",
+    "deqiqe": 3.08
+  },
+  {
+    "ad": "Caminandes: Llamigos",
+    "link": "https://commons.wikimedia.org/wiki/Special:FilePath/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm",
+    "deqiqe": 2.5
+  },
+  {
+    "ad": "Wing It!",
+    "link": "https://commons.wikimedia.org/wiki/Special:FilePath/WING_IT!_-_Blender_Open_Movie-full_movie.webm",
+    "deqiqe": 3.97
+  }
+]
